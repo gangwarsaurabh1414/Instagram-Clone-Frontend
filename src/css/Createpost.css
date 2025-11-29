@@ -1,0 +1,42 @@
+.createPost{
+    max-width: 500px;
+    margin: 50px auto;
+    border: 5px solid rgb(173,173,173);
+    border-radius: 8px;
+}
+
+.main-div{
+    border-top: 5px solid rgb(173,173,173);
+}
+
+.post-header{
+    display: flex;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background: #dedede5d;
+}
+
+.post-header > h4{
+    margin: 3px auto;
+}
+#post-btn{
+    border: none;
+    font-weight:bold;
+    cursor: pointer;
+    color: #2699e6;
+}
+
+.details{
+   border-top: 4px solid rgb(173,173,173);
+}
+textarea{
+    width: 90%;
+    padding-left: 10px;
+    border: none;
+    outline: none;
+}
+#output{
+    width: 300px;
+    border: none;
+    outline: none;
+    margin-top: 7px;
+}
